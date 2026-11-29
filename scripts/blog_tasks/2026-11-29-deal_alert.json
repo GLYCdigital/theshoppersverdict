@@ -1,0 +1,53 @@
+{
+  "slug": "best-value-coffee-deals-kitchenaid",
+  "slot": "deal_alert",
+  "topic": "Best Value Coffee Deals",
+  "angle": "Which products are genuinely worth their current price \u2014 and which to skip.",
+  "reviews": [
+    {
+      "title": "KitchenAid BCG ER Blade Coffee",
+      "url": "/coffee/kitchenaid-bcg111er-blade-coffee-grinder-4-oz-empire/",
+      "amazon_url": "https://www.amazon.com/dp/B006H41LX8/?tag=tsvglyc-20",
+      "amazon_image": "https://m.media-amazon.com/images/I/513pMKuNb7L._AC_SL1280_.jpg",
+      "verdict": 4.5,
+      "rating": 4.5,
+      "price": 44.95,
+      "count": 14812,
+      "pros": [
+        "KitchenAid BCG111ER review",
+        "KitchenAid blade coffee grinder",
+        "best electric coffee grinder"
+      ]
+    },
+    {
+      "title": "Instant Lift Brow Pencil Dual",
+      "url": "/luxury-beauty/elf-instant-lift-brow-pencil-blonde-review/",
+      "amazon_url": "https://www.amazon.com/dp/B07PBQZ3KF/?tag=tsvglyc-20",
+      "amazon_image": "https://m.media-amazon.com/images/I/51q4yBqcL0L._AC_SL1500_.jpg",
+      "verdict": 4.6,
+      "rating": 4.6,
+      "price": 9.57,
+      "count": 14358,
+      "pros": [
+        "e.l.f. instant lift brow pencil review",
+        "elf brow pencil review",
+        "best drugstore brow pencil"
+      ]
+    },
+    {
+      "title": "HTH Pool Care Shock Advanced",
+      "url": "/patio-lawn-garden/hth-52037r-pool-care-shock-advanced-swimming-pool-chemical-cal-hypo-formula-review/",
+      "amazon_url": "https://www.amazon.com/dp/B09R82X1S5/?tag=tsvglyc-20",
+      "amazon_image": "https://m.media-amazon.com/images/I/71HW8DNg6EL._AC_SL1500_.jpg",
+      "verdict": 4.6,
+      "rating": 4.7,
+      "price": 54.55,
+      "count": 13985,
+      "pros": [
+        "hth 52037r pool review",
+        "Good overall value",
+        "Minor drawbacks to be aware of"
+      ]
+    }
+  ]
+}
